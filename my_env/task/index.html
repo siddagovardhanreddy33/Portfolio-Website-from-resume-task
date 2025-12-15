@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidda Govardhan Reddy - Data Analyst Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;660&family=Open+Sans:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Sidda Govardhan Reddy</a>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero section">
+            <div class="container hero-content">
+                <h1 class="hero-title">Hello, I'm <span class="highlight">Sidda Govardhan Reddy</span></h1>
+                <p class="hero-subtitle">A dedicated <span class="highlight">Data Analyst</span> transforming data into actionable insights.</p>
+                <p class="hero-description">Skilled in data management, dashboard development, data cleaning, visualization, and business analysis.</p>
+                <a href="#projects" class="btn primary-btn">Explore My Work <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <p class="about-text">
+                    Skilled in data management and dashboard development with strong expertise in data cleaning, data visualization, and business analysis. Experienced in web scraping, relational database design, and KPI reporting. Skilled in transforming raw data into actionable insights to support business decision-making and operational efficiency.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3><i class="fas fa-code icon-primary"></i> Programming & Libraries</h3>
+                        <ul>
+                            <li>Python</li>
+                            <li>Pandas</li>
+                            <li>NumPy</li>
+                            <li>Matplotlib</li>
+                            <li>Seaborn</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-globe icon-primary"></i> Web Scraping</h3>
+                        <ul>
+                            <li>BeautifulSoup</li>
+                            <li>Requests</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-chart-bar icon-primary"></i> Business Intelligence</h3>
+                        <ul>
+                            <li>Power BI (DAX, Data Modeling, Interactive Dashboards, Power Query)</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-database icon-primary"></i> Data Analysis</h3>
+                        <ul>
+                            <li>Data Cleaning</li>
+                            <li>EDA (Exploratory Data Analysis)</li>
+                            <li>Data Transformation</li>
+                            <li>Reporting</li>
+                            <li>Insights Generation</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-server icon-primary"></i> Databases</h3>
+                        <ul>
+                            <li>SQL (MySQL - Joins, Subqueries, Aggregations, Window Functions, CTE table)</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-file-excel icon-primary"></i> Excel</h3>
+                        <ul>
+                            <li>Pivot Tables</li>
+                            <li>XLOOKUP, VLOOKUP, INDEX-MATCH</li>
+                            <li>Charts</li>
+                            <li>Conditional Formatting</li>
+                            <li>Power Query</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title">My Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card" data-project-id="fertilizer-analysis">
+                        <h3 class="project-title">Fertilizer Market Analysis in India</h3>
+                        <p class="project-tech">Python (EDA & Web Scraping)</p>
+                        <p class="project-description">Scraped fertilizer product data from Flipkart, deployed EDA to compare organic vs. inorganic fertilizers, and implemented customer segmentation analyses.</p>
+                        <button class="btn secondary-btn view-project-btn">View Details <i class="fas fa-info-circle"></i></button>
+                    </div>
+
+                    <div class="project-card" data-project-id="grocery-management">
+                        <h3 class="project-title">Grocery Store Management System</h3>
+                        <p class="project-tech">SQL Data Analysis Project</p>
+                        <p class="project-description">Engineered database schema, performed in-depth SQL data analysis to identify and resolve data quality issues, and evaluated sales data.</p>
+                        <button class="btn secondary-btn view-project-btn">View Details <i class="fas fa-info-circle"></i></button>
+                    </div>
+
+                    <div class="project-card" data-project-id="banking-dashboard">
+                        <h3 class="project-title">Banking Data Analysis Dashboard</h3>
+                        <p class="project-tech">Power BI</p>
+                        <p class="project-description">Generated an interactive Power BI dashboard, refined raw sales data with Power Query, and architected intricate DAX measures for trend analysis.</p>
+                        <button class="btn secondary-btn view-project-btn">View Details <i class="fas fa-info-circle"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="education section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="education-item">
+                    <h3>Bachelor of Computer Applications</h3>
+                    <p class="institution">Pragnya degree college, Osmania university</p>
+                    <p class="location">Chandanagar, HYD</p>
+                    <p class="date">09/2022 – 05/2025</p>
+                </div>
+                <div class="education-item">
+                    <h3>Data Science Certification Program</h3>
+                    <p class="institution">Innomatics Research Labs</p>
+                    <p class="location">Hyderabad, JNTU</p>
+                    <p class="date">06/2025 – Present</p>
+                    <ul>
+                        <li>Focus: Real-world analytics and machine learning.</li>
+                        <li>Hands-on training in Python, SQL, Power BI, and Data Analysis.</li>
+                        <li>Learned data cleaning, EDA, visualization, and dashboard development.</li>
+                        <li>Worked with Pandas, NumPy, Matplotlib, and Seaborn on real projects.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="achievements section">
+            <div class="container">
+                <h2 class="section-title">Achievements</h2>
+                <ul class="achievements-list">
+                    <li><i class="fas fa-trophy highlight"></i> Improved data acquisition efficiency by gathering pricing, ratings, and detailed specifications for over 1500 products each week.</li>
+                    <li><i class="fas fa-trophy highlight"></i> Improved data processing speeds by 20% by enhancing disparate data formats.</li>
+                    <li><i class="fas fa-trophy highlight"></i> Contributed to a 15% increase in targeted marketing efficiency through customer segmentation analyses.</li>
+                    <li><i class="fas fa-trophy highlight"></i> Influenced a top 3 management decision regarding optimal product positioning strategy through comprehensive analysis.</li>
+                    <li><i class="fas fa-trophy highlight"></i> Led to a 7% improvement in data accuracy and database uptime of 99.9% for business operations through schema engineering.</li>
+                    <li><i class="fas fa-trophy highlight"></i> Reduced reporting errors by 10% by identifying and resolving 12 data quality issues.</li>
+                    <li><i class="fas fa-trophy highlight"></i> Recouped 15% of initial investment by implementing a clearance strategy for slow-moving inventory.</li>
+                    <li><i class="fas fa-trophy highlight"></i> Led to a 20% improvement in the accuracy of inventory forecasts by refining and restructuring raw sales data.</li>
+                    <li><i class="fas fa-trophy highlight"></i> Enabled a 25% reduction in report generation time for stakeholders through intricate DAX measures.</li>
+                    <li><i class="fas fa-trophy highlight"></i> Optimized decision-making by automating reporting and enabling real-time monitoring of financial indicators.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="contact-text">I'm always open to new opportunities and collaborations. Feel free to reach out!</p>
+                <div class="contact-links">
+                    <a href="mailto:govardhanreddy.sidda@email.com" class="btn primary-btn"><i class="fas fa-envelope"></i> Email Me</a>
+                    <a href="https://www.linkedin.com/in/siddagovardhanreddy" target="_blank" rel="noopener noreferrer" class="btn secondary-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    <!-- Add GitHub if available -->
+                    <!-- <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a> -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sidda Govardhan Reddy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Project Modal Structure -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3 id="modal-project-title"></h3>
+            <p class="modal-project-tech"></p>
+            <div id="modal-project-details"></div>
+            <div class="modal-actions">
+                <!-- Placeholder for GitHub/Live Demo links -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
